@@ -487,6 +487,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://shopsavvy.com/favicon.ico" height="14" alt="ShopSavvy Logo" /> **[ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server)**<sup><sup>⭐</sup></sup> - Complete product and pricing data solution for AI assistants. Search for products by barcode/ASIN/URL, access detailed product metadata, access comprehensive pricing data from thousands of retailers, view and track price history, and more. Published as `@shopsavvy/mcp-server`.
 
 <br />
+- <img height="12" width="12" src="https://cdn.simpleicons.org/python" /> [AQXLOGISTICS/aqx-shipping-rates-mcp](https://github.com/AQXLOGISTICS/aqx-shipping-rates-mcp) - Calculate cross-border US air freight rates, IATA volumetric weight, 6-digit HS code customs duties/VAT, and US retailer forwarding policies across 23 countries.
 
 ## 📦 <a name="data-platforms"></a>Data Platforms
 
