@@ -481,6 +481,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 ## 🛒 <a name="e-commerce"></a>E-Commerce
 
+- [AQX Logistics Shipping Rates & Tracking MCP](https://github.com/AQXLOGISTICS/aqx-shipping-rates-mcp) - Official Streamable-HTTP (`https://aqxlogistics.com/api/mcp`) and PyPI MCP server for real-time US-to-23-country air freight quotes, volumetric consolidation savings, 65-store US shopping checks, and 17TRACK #10154 parcel tracking.
+
 > E-Commerce platforms.
 
 - <img src="https://www.mercadolibre.com.ar/favicon.ico" height="14" alt="MercadoLibre Logo" /> [Mercado Libre](https://mcp.mercadolibre.com/) - Mercado Libre's official MCP server, offering tools to interact with our marketplace, simplifying tasks and product integration.
